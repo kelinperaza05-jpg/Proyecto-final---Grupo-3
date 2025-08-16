@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Borel&family=Fira+Mono:wght@400;500;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Borel", cursive;
+  font-family: "Fira Mono", monospace;
+  font-family: "Poppins", sans-serif;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+    background: url(../img/links_bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+
+h1 {
+    color: #f5f5f5;
+    text-align: center;
+    padding: 100px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.anclas {
+    border-radius: 20px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    backdrop-filter: blur(3px);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background: #f5f5f5b6;
+    padding: 100px;
+    width: 900px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: .5rem;
+}
+
+.anclas .a {
+    font-size: 1.2rem;
+    border-radius: 20px;
+    text-align: center;
+    margin: 10px;
+    padding: 15px;
+    background: #ff1493;
+}
+
+.anclas i {
+    position: relative;
+    top: 1px;
+    left: 0;
+    color: #162638;
+}
+
+.anclas a {
+    text-decoration: none;
+    color: #f5f5f5;
+    padding: 0 0 0 10px;
+}
+
+.anclas a:hover {
+    text-decoration: underline;
+    transition: all .5s ease-in-out;
+}

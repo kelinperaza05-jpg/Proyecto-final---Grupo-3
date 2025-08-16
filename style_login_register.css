@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Borel&family=Fira+Mono:wght@400;500;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Borel", cursive;
+  font-family: "Fira Mono", monospace;
+  font-family: "Poppins", sans-serif;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(../img/gallery3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    position: absolute;
+    max-width: 430px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.5);
+    box-shadow: 5px 8px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+.container .forms {
+    display: flex;
+    height: 560px;
+    width: 200%;
+    transition: height 0.2s ease;
+}
+
+.container .form {
+    padding: 30px;
+    width: 50%;
+    background: #c7a07ad3;
+    backdrop-filter: blur(3px);
+    transition: margin-left 0.18s ease;
+}
+
+.container.active .login {
+    margin-left: -50%;
+    opacity: 0;
+    transition: margin-left 0.18s ease, opacity 0.15s ease;
+}
+
+.container .register {
+    opacity: 1;
+    transition: opacity 0.09s ease;
+}
+
+.container.active .register {
+    opacity: 1;
+    transition: opacity 0.2s ease;
+}
+
+.container.active .forms {
+    height: 620px;
+}
+
+.container .form .title {
+    position: relative;
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.form .title::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    width: 30px;
+    background: #ff1493;
+    border-radius: 25px;
+}
+
+.form span {
+    color: #f5f5f5;
+}
+
+.form .input_field {
+    position: relative;
+    height: 50px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.input_field input {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    padding: 0 35px;
+    border: none;
+    outline: none;
+    color: #162638;
+    border-bottom: 2px solid #162638;
+    border-top: 2px solid transparent;
+    font-size: 16px;
+    background: none;
+    transition: all .4s ease-in-out;
+}
+
+.input_field input:is(:focus){
+    border-bottom-color: #ff1493;
+}
+
+input::placeholder {
+    color: #162638;
+}
+
+.input_field i {
+    position: absolute;
+    color: #162638;
+    top: 50%;
+    transition: all .4s ease-in-out;
+    transform: translateY(-50%);
+    font-size: 23px;
+}
+
+.input_field input:is(:focus) ~ i{
+    color: #ff1493;
+}
+
+.input_field i.icon {
+    left: 0;
+}
+
+.input_field i.ShowHidePw {
+    right: 0;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.form .checkbox_text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.checkbox_text .checkbox_content {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox_text .checkbox_content input {
+    margin: 0 8px 1px 4px;
+    accent-color: #242020;
+}
+
+.checkbox_text .checkbox_content label {
+    color: #162638;
+}
+
+.form .text {
+    color: #162638;
+    font-size: 14px;
+}
+
+.form a.text {
+    letter-spacing: 1px;
+    color: #00470f;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form a:hover {
+    text-decoration: underline;
+}
+
+.form .button {
+    margin-top: 30px;
+}
+
+.form .button input {
+    border: none;
+    letter-spacing: 1px;
+    color: #f5f5f5;
+    cursor: pointer;
+    font-weight: 500;
+    border-radius: 6px;
+    background: #b11266;
+    font-size: 17px;
+    transition: all .5s ease-in-out;
+}
+
+.form .button input:hover {
+    background: #000;
+}
+
+.form .login_signup {
+    margin-top: 30px;
+    text-align: center;
+    font-weight: 600;
+}
+
+#mensaje {
+    position: relative;
+    top: 10px;
+    text-align: center;
+}
+
+#mensaje_reg {
+    position: relative;
+    top: 10px;
+    text-align: center;
+}
+
+.super_p {
+    position: absolute;
+    color: #ff0088;
+    top: 50px;
+    font-weight: 600;
+}

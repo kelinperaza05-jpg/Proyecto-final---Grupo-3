@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="C.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Coffee Time</title>
+</head>
+<body>
+
+<header>
+  <div class="container_coffe">
+    <div class="container coffe">
+      <div class="customer_support">
+        <i class="fa-solid fa-headset"></i>
+        <div class="content_customer_support">
+          <span class="text">Servicio al Cliente</span>
+          <span class="number">+(504) 8779-6625</span>
+        </div>
+      </div>
+      <div class="container_logo">
+        <i class="fa-solid fa-mug-hot"></i>
+        <h1 class="logo"><a href="#">Coffee Time</a></h1>
+        <i class="fa-solid fa-clock"></i>
+      </div>
+      <div class="container_user">
+        <a href="login_register.html"><i class="fa-solid fa-user"></i></a>
+        <i id="cart-icon" class="fa-solid fa-basket-shopping"></i>
+        <div class="content_shopping_cart">
+          <span class="text">Carrito</span>
+          <span id="cart-count" class="number">(0)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container_navbar" id="inicio">
+   <div class="container_navbar" id="inicio">
+    <nav class="navbar container">
+      <i class="fa-solid fa-bars" id="menu-toggle"></i>
+<ul class="menu" id="menu">
+  <li><a href="index.html">Inicio</a></li>
+  <li><a href="Nosotros.html">Nosotros</a></li>
+  <li><a href="catálogo.html">Catálogo</a></li>
+  <li><a href="más.html">Más</a></li>
+</ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Modal carrito -->
+<div id="cart-modal" class="cart-modal hidden">
+  <h2>Carrito de Compras</h2>
+  <ul id="cart-items"></ul>
+  <button id="close-cart" class="close-cart">Cerrar</button>
+</div>
+
+
+<section class="banner">
+  <div class="content_banner">
+    <p>Café Delicioso</p>
+    <h2>
+      100% Hecho En Casa <br />
+      Natural y Fresco
+    </h2>
+    <a href="#">¿Ya tienes el Tuyo?</a>
+  </div>
+</section>
+<br> 
+<section class="container especials">
+  <h1 class="heading_1">Especiales</h1>
+  <div class="container_products">
+    <div class="cards_products">
+      <div class="container_img">
+        <img src="cafe-viena.jpg" alt="Café Viena" title="Café Viena" />
+        
+      </div>
+      <div class="content_cant_product">
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <h3>Café Viena</h3>
+        <span class="add_cart"><i class="fa-solid fa-basket-shopping"></i></span>
+        <p class="price">85.00 lps</p>
+      </div>
+    </div>
+
+    <div class="cards_products">
+      <div class="container_img">
+        <img src="cafe-liqueurs.jpg" alt="Café Liqueurs" title="Café Liqueurs" />
+      </div>
+      <div class="content_cant_product">
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+        </div>
+        <h3>Café Liqueurs</h3>
+        <span class="add_cart"><i class="fa-solid fa-basket-shopping"></i></span>
+        <p class="price">110.00 lps</p>
+      </div>
+    </div>
+
+   <div class="cards_products">
+      <div class="container_img">
+        <img src="piña.jpg" alt="Pastelito de Piña" title="Pastelito de Piña" />
+      </div>
+      <div class="content_cant_product">
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+        </div>
+        <h3>Pastelito de Piña</h3>
+        <span class="add_cart"><i class="fa-solid fa-basket-shopping"></i></span>
+        <p class="price">45.00 lps</p>
+      </div>
+    </div>
+
+   <div class="cards_products">
+      <div class="container_img">
+        <img src="coco.jpg" alt="coco" title="coco" />
+      </div>
+      <div class="content_cant_product">
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+        </div>
+        <h3>Galleta de coco</h3>
+        <span class="add_cart"><i class="fa-solid fa-basket-shopping"></i></span>
+        <p class="price">35.00 lps</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="footer">
+  <div class="container container_footer">
+    <div class="menu_footer">
+      <div class="contact_info">
+        <p class="title_footer">Información de Contacto</p>
+        <ul>
+          <li>Dirección: Colvisula, San Pedro Sula, Cortes</li>
+          <li>Teléfono: +(504) 8779-6625</li>
+          <li>Email: coffetime@gmail.com</li>
+        </ul>
+        
+      </div>
+    </div>
+    <div class="copyright">
+      <p>Desarrollado por Grupo#3 &copy; 2025</p>
+      <img src="payment.png" alt="Payment" title="Metodos de Pago">
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

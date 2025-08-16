@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style_login_register.css" />
+  <link rel="icon" href="C.png" />
+  <link href="https://cdn.jsdelivr.net/npm/@iconscout/unicons@4.0.8/css/line.min.css" rel="stylesheet" />
+  <title>Contáctanos</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="forms">
+      <div class="form contact">
+        <span class="title">CONTACTO</span><br><br>
+
+        <form action="" id="form_contact" method="POST">
+          <div class="input_field">
+            <input type="text" id="nombre_completo" name="nombre_completo" placeholder="Nombre Completo" />
+            <i class="uil uil-user icon"></i>
+            <p class="super_p" id="nombre_error"></p>
+          </div>
+          <div class="input_field">
+            <input type="email" id="correo" name="correo" placeholder="Correo Electrónico" />
+            <i class="uil uil-envelope icon"></i>
+            <p class="super_p" id="correo_error"></p>
+          </div>
+          <div class="input_field">
+            <input type="text" id="asunto" name="asunto" placeholder="Asunto" />
+            <i class="uil uil-edit icon"></i>
+            <p class="super_p" id="asunto_error"></p>
+          </div><br><br>
+          
+
+          <div class="input_field button">
+            <input type="submit" value="Enviar Mensaje" />
+          </div>
+          <p id="mensaje_enviado"></p>
+        </form>
+
+        <div class="login_signup">
+          <span class="text">Volver al Menú Principal
+            <a class="text singup_link" href="index.html">Regresar</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="scrip.js"></script>
+</body>
+
+</html>
